@@ -3,9 +3,6 @@ package;
 import flixel.FlxG;
 import flixel.FlxGame;
 import openfl.display.Sprite;
-import states.DebugState;
-import states.PlayState;
-import states.TitleState;
 
 class Main extends Sprite
 {
@@ -17,7 +14,7 @@ class Main extends Sprite
         var windowHeight:Int = 720;
         var drawUpdateRate:Int = 144;
         var skipSplash:Bool = true;
-        var game:FlxGame = new FlxGame(windowWidth, windowHeight, DebugState, drawUpdateRate, drawUpdateRate, skipSplash);
+        var game:FlxGame = new FlxGame(windowWidth, windowHeight, states.PlayState, drawUpdateRate, drawUpdateRate, skipSplash);
         
         addChild(game);
         FlxG.autoPause = false;
