@@ -1,0 +1,25 @@
+{
+    "meta": {
+        "bpm": 100,
+        "scrollSpeed": 2,
+        "songStartOffset": 0,
+        "title": "Tutorial",
+        "songID": "tutorial",
+        "artist": "",
+        "songEnding": 0,
+        "laneCount": 2
+    },
+    "lanes": [
+        {
+            "id": 0,
+            "notes": [
+                {
+                    "time": 2.4,
+                    "sustainTime": 0,
+                    "type": 0
+                }
+            ]
+        }
+    ],
+    "events": []
+}
